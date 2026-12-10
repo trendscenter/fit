@@ -1,17 +1,17 @@
 # Dynamic FNC Fusion
 
 ### Table of Contents
-1. [Introduction](#secIntro)
-2. [How to Run](#secRun)
-3. [Report Generation](#secReport)
+1. [Introduction](#introduction)
+2. [How to Run](#how-to-run)
+3. [Report Generation](#report-generation)
 
-### Introduction <a name="secIntro"></a>
+### Introduction
  Dynamic FNC (dFNC) Fusion combines dynamic FNC from GIFT, using KMEANS kernel to get multiple states
  with another modality (e.g., structural T1, gray matter) by fusion. 
  Since you get multiple states from GIFT's dynamic FNC, you have to run a dFNC Fusion batch script for each state from GIFT's dFNC.
  More information about how to run is in next section.
 
-### How to Run <a name="secRun"></a>
+### How to Run
  This example performs fusion ICA between dynamic functional network
  connectivity (dFNC) derived from fMRI and a structural modality (e.g.,
  gray matter volume, GMV) from the same subjects.
@@ -139,4 +139,4 @@
       Functionally-Adaptive Gray and White Matter Structural 
       Basis Sets via Dynamic Fusion of Multimodal MRI Data. 
 
-### Report Generation <a name="secReport"></a>
+### Report Generation
