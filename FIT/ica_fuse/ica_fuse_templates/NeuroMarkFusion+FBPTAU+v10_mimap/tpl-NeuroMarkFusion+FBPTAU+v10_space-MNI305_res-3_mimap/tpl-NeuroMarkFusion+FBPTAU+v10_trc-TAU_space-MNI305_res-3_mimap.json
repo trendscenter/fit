@@ -1,0 +1,522 @@
+{
+  "Name": "Florbetapir Tau part of Amyloid-Tau Fusion ICA Joint Molecular Network Maps (JMN-96, MNI305 Space, 3 mm)",
+  "BIDSVersion": "1.11.1",
+  "Description": "flortaucipir (tau) spatial maps of amyloid-tau Fusion ICA Joint Molecular Network Maps of 96 joint molecular networks identified using high-order joint ICA of paired florbetapir and flortaucipir PET observations. Paired maps characterize shared variation without requiring spatial co-localization.",
+  "Modality": "PET",
+  "TracerName": "Flortaucipir",
+  "SpatialReference": "MNI305",
+  "Resolution": "3mm",
+  "LevelType": "group",
+  "SampleSize": 320,
+  "NumberOfPairedObservations": 378,
+  "GroupDescription": "Cognitively normal (CN), mild cognitive impairment (MCI), and Alzheimer’s disease (AD)",
+  "AtlasType": "Fusion ICA part with the tau part of the joint amyloid-tau networks (JMNs)",
+  "Method": "High-order joint independent component analysis (joint ICA)",
+  "NumberOfComponents": 96,
+  "NumberOfEstimatedComponents": 100,
+  "NumberOfExcludedComponents": 4,
+  "NumberOfICASSORepetitions": 20,
+  "ICLabel": [
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-IT",
+    "GM:HC-IT",
+    "GM:HC-IT",
+    "GM:HC-TP",
+    "GM:PL",
+    "GM:PL",
+    "GM:PL",
+    "GM:PL",
+    "GM:SC-BG",
+    "GM:SC-BG",
+    "GM:SC-BG",
+    "GM:SC-ET",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:SM",
+    "GM:TN-CE",
+    "GM:TN-CE",
+    "GM:TN-CE",
+    "GM:TN-CE",
+    "GM:TN-CE",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-SA",
+    "GM:TN-SA",
+    "GM:TN-SA",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OT",
+    "GM:VI-OT",
+    "GM:VI-OT",
+    "WM:CB",
+    "WM:FR",
+    "WM:FR",
+    "WM:IN",
+    "WM:IN",
+    "WM:OT",
+    "WM:OT",
+    "WM:SM-AS",
+    "WM:SM-MS",
+    "WM:SM-PS",
+    "WM:SM-PS",
+    "WM:TP",
+    "WM:TP",
+    "GM:CB",
+    "GM:CB",
+    "GM:CB",
+    "GM:CB",
+    "GM:CB",
+    "GM:HC-FR",
+    "GM:HC-FR",
+    "GM:HC-TP",
+    "GM:PL",
+    "GM:PL",
+    "GM:SC-BG",
+    "GM:SM",
+    "GM:TN-CE",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:TN-DMN",
+    "GM:VI-OC",
+    "GM:VI-OC",
+    "GM:VI-OT",
+    "WM:IN",
+    "WM:SC-PH",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "ICDescription": {
+    "IC001": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC002": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC003": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC004": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC005": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC006": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC007": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC008": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC009": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC010": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Frontal Subdomain"
+    },
+    "IC011": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Insular-Temporal Subdomain"
+    },
+    "IC012": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Insular-Temporal Subdomain"
+    },
+    "IC013": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Insular-Temporal Subdomain"
+    },
+    "IC014": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": "GM: Temporoparietal Subdomain"
+    },
+    "IC015": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": "GM: Paralimbic Domain"
+    },
+    "IC016": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": "GM: Paralimbic Domain"
+    },
+    "IC017": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": "GM: Paralimbic Domain"
+    },
+    "IC018": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": "GM: Paralimbic Domain"
+    },
+    "IC019": {
+      "Domain": "GM: Subcortical Domain",
+      "Subdomain": "GM: Basal Ganglia Subdomain"
+    },
+    "IC020": {
+      "Domain": "GM: Subcortical Domain",
+      "Subdomain": "GM: Basal Ganglia Subdomain"
+    },
+    "IC021": {
+      "Domain": "GM: Subcortical Domain",
+      "Subdomain": "GM: Basal Ganglia Subdomain"
+    },
+    "IC022": {
+      "Domain": "GM: Subcortical Domain",
+      "Subdomain": "GM: Extended Thalamic Subdomain"
+    },
+    "IC023": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC024": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC025": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC026": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC027": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC028": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC029": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC030": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC031": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC032": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": "GM: Sensorimotor Domain"
+    },
+    "IC033": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC034": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC035": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC036": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC037": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC038": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC039": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC040": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC041": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC042": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC043": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Default Mode Subdomain"
+    },
+    "IC044": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Salience Subdomain"
+    },
+    "IC045": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Salience Subdomain"
+    },
+    "IC046": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Salience Subdomain"
+    },
+    "IC047": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC048": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC049": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC050": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC051": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC052": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC053": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital Subdomain"
+    },
+    "IC054": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipitotemporal Subdomain"
+    },
+    "IC055": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipitotemporal Subdomain"
+    },
+    "IC056": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipitotemporal Subdomain"
+    },
+    "IC057": {
+      "Domain": "WM: Cerebellar-Brainstem Domain",
+      "Subdomain": "WM: Cerebellar-Brainstem Subdomain"
+    },
+    "IC058": {
+      "Domain": "WM: Frontal Domain",
+      "Subdomain": "WM: Frontal Subdomain"
+    },
+    "IC059": {
+      "Domain": "WM: Frontal Domain",
+      "Subdomain": "WM: Frontal Subdomain"
+    },
+    "IC060": {
+      "Domain": "WM: Insular Domain",
+      "Subdomain": "WM: Insular Subdomain"
+    },
+    "IC061": {
+      "Domain": "WM: Insular Domain",
+      "Subdomain": "WM: Insular Subdomain"
+    },
+    "IC062": {
+      "Domain": "WM: Occipitotemporal Domain",
+      "Subdomain": "WM: Occipitotemporal Subdomain"
+    },
+    "IC063": {
+      "Domain": "WM: Occipitotemporal Domain",
+      "Subdomain": "WM: Occipitotemporal Subdomain"
+    },
+    "IC064": {
+      "Domain": "WM: Sensorimotor Domain",
+      "Subdomain": "WM: Anterior Sensorimotor Subdomain"
+    },
+    "IC065": {
+      "Domain": "WM: Sensorimotor Domain",
+      "Subdomain": "WM: Middle Sensorimotor Subdomain"
+    },
+    "IC066": {
+      "Domain": "WM: Sensorimotor Domain",
+      "Subdomain": "WM: Posterior Sensorimotor Subdomain"
+    },
+    "IC067": {
+      "Domain": "WM: Sensorimotor Domain",
+      "Subdomain": "WM: Posterior Sensorimotor Subdomain"
+    },
+    "IC068": {
+      "Domain": "WM: Temporoparietal Domain",
+      "Subdomain": "WM: Temporoparietal Subdomain"
+    },
+    "IC069": {
+      "Domain": "WM: Temporoparietal Domain",
+      "Subdomain": "WM: Temporoparietal Subdomain"
+    },
+    "IC070": {
+      "Domain": "GM: Cerebellar Domain",
+      "Subdomain": "GM: Cerebellar Domain"
+    },
+    "IC071": {
+      "Domain": "GM: Cerebellar Domain",
+      "Subdomain": "GM: Cerebellar Domain"
+    },
+    "IC072": {
+      "Domain": "GM: Cerebellar Domain",
+      "Subdomain": "GM: Cerebellar Domain"
+    },
+    "IC073": {
+      "Domain": "GM: Cerebellar Domain",
+      "Subdomain": "GM: Cerebellar Domain"
+    },
+    "IC074": {
+      "Domain": "GM: Cerebellar Domain",
+      "Subdomain": ""
+    },
+    "IC075": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": ""
+    },
+    "IC076": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": ""
+    },
+    "IC077": {
+      "Domain": "GM: Higher Cognition Domain",
+      "Subdomain": ""
+    },
+    "IC078": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": ""
+    },
+    "IC079": {
+      "Domain": "GM: Paralimbic Domain",
+      "Subdomain": ""
+    },
+    "IC080": {
+      "Domain": "GM: Subcortical Domain",
+      "Subdomain": ""
+    },
+    "IC081": {
+      "Domain": "GM: Sensorimotor Domain",
+      "Subdomain": ""
+    },
+    "IC082": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: Central Executive Subdomain"
+    },
+    "IC083": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: DMN Subdomain"
+    },
+    "IC084": {
+      "Domain": "GM: Triple Network Domain",
+      "Subdomain": "GM: DMN Subdomain"
+    },
+    "IC085": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: DMN Subdomain"
+    },
+    "IC086": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital subdomain"
+    },
+    "IC087": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipital subdomain"
+    },
+    "IC088": {
+      "Domain": "GM: Visual Domain",
+      "Subdomain": "GM: Occipitotemporal Subdomain"
+    },
+    "IC089": {
+      "Domain": "WM: Insular Domain",
+      "Subdomain": ""
+    },
+    "IC090": {
+      "Domain": "WM: Subcortical Domain",
+      "Subdomain": "WM: Posterior Hippocampal"
+    },
+    "IC091": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    },
+    "IC092": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    },
+    "IC093": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    },
+    "IC094": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    },
+    "IC095": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    },
+    "IC096": {
+      "Description": "No label for flortaucipir",
+      "Domain": "",
+      "Subdomain": ""
+    }
+  },
+  "DerivedFrom": "Paired florbetapir (amyloid) and flortaucipir (tau) PET observations from ADNI. This file contains the flortaucipir spatial maps.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.64898/2026.08.11.744123",
+    "https://www.biorxiv.org/content/10.64898/2026.08.11.744123v1"
+  ],
+  "HowToAcknowledge": "Bimali, B., Chen, J., & Iraji, A. (2026). Amyloid-Tau PET Fusion Reveals Covarying Network Territories Linked to Disease Stage, Cognition, and APOE4 in Alzheimer's Disease. bioRxiv. https://doi.org/10.64898/2026.08.11.744123",
+  "SourceDatasets": [
+    {
+      "URL": "https://adni.loni.usc.edu",
+      "Name": "Alzheimer’s Disease Neuroimaging Initiative (ADNI)"
+    }
+  ],
+  "DataUseRestrictions": "Public redistribution is subject to applicable ADNI data-use requirements."
+}

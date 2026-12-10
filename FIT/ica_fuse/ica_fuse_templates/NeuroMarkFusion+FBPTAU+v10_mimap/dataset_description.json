@@ -1,0 +1,69 @@
+{
+  "Name": "Amyloid-Tau Fusion ICA template (Joint Molecular Network Maps) in Alzheimer's Disease",
+  "Description": "96 joint molecular networks (JMNs) identified using high-order joint independent component analysis of paired florbetapir (amyloid) and flortaucipir (tau) PET scans from the Alzheimer's Disease Neuroimaging Initiative (ADNI). Each JMN consists of two modality-specific spatial maps, MN-amyloid and MN-tau, representing coordinated patterns of variation across paired PET observations.",
+  "Method": "High-order joint independent component analysis (joint ICA)",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "derivative",
+  "GeneratedBy": [{
+        "Name": "FIT, Joint ICA",
+        "Description": "Fusion ICA Toolbox found at https://github.com/trendscenter/fit, using high-order joint independent component analysis of paired amyloid and tau PET scans"
+  }],
+  "NumberOfComponents": 96,
+  "NumberOfEstimatedComponents": 100,
+  "NumberOfExcludedComponents": 4,
+  "NumberOfICASSORepetitions": 20,
+  "SpatialReference": "MNI305",
+  "VoxelSize": [3, 3, 3],
+  "VoxelSizeUnits": "mm",
+  "SourceDataset": {
+    "Name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)",
+    "NumberOfParticipants": 320,
+    "NumberOfPairedObservations": 378,
+    "DiagnosticGroups": [
+      "Cognitively Normal (CN)",
+      "Mild Cognitive Impairment (MCI)",
+      "Alzheimer's Disease (AD)"
+    ]
+  },
+  "Modalities": {
+    "Amyloid": {
+      "ImagingModality": "PET",
+      "Tracer": "Florbetapir",
+      "NumberOfMaps": 96,
+      "TracerCode": "FBP"
+    },
+    "Tau": {
+      "ImagingModality": "PET",
+      "Tracer": "Flortaucipir",
+      "NumberOfMaps": 96,
+      "TracerCode": "TAU"
+    }
+  },
+  "Weights": {
+    "Description": "Spatial weights identify brain regions where amyloid and tau PET signals covary across individuals. Paired maps represent the spatial contribution of each pathology to a joint molecular network. The maps characterize shared variation between amyloid and tau without requiring spatial co-localization."
+  },
+  "ComponentLabels": {
+    "Description": "Joint molecular network identifiers ranging from JMN001 to JMN096. Corresponding amyloid and tau spatial maps share the same JMN identifier.",
+    "File": "labels_amyloid_tau_JMNs.xlsx",
+    "Contents": [
+      "Component identifiers",
+      "Spatial localization classes",
+      "Functional domain labels",
+      "Functional subdomain labels",
+      "Pearson spatial correlations between paired amyloid and tau maps"
+    ]
+  },
+  "ReleaseContents": {
+    "MNs_amyloid/": "96 amyloid spatial maps in NIfTI format.",
+    "MNs_tau/": "96 tau spatial maps in NIfTI format.",
+    "labels_amyloid_tau_JMNs.xlsx": "Component identifiers, spatial localization classes, functional domain and subdomain labels, and Pearson spatial correlations."
+  },
+  "ReferencesAndLinks": [
+    "Bimali, B., Chen, J., & Iraji, A. (2026). Amyloid-Tau PET Fusion Reveals Covarying Network Territories Linked to Disease Stage, Cognition, and APOE4 in Alzheimer's Disease. bioRxiv.",
+    "https://doi.org/10.64898/2026.08.11.744123",
+    "https://www.biorxiv.org/content/10.64898/2026.08.11.744123v1"
+  ],
+  "HowToAcknowledge": "When using these molecular maps, please cite Bimali, B., Chen, J., & Iraji, A. (2026). Amyloid-Tau PET Fusion Reveals Covarying Network Territories Linked to Disease Stage, Cognition, and APOE4 in Alzheimer's Disease. bioRxiv. https://doi.org/10.64898/2026.08.11.744123",
+  "Acknowledgements": "The molecular maps were derived from Alzheimer's Disease Neuroimaging Initiative (ADNI) data.",
+  "DataUseRestrictions": "Public redistribution is subject to applicable ADNI data-use requirements."
+}
