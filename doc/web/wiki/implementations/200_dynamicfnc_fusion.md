@@ -1,4 +1,4 @@
-# Dynamic FNC Fusion
+# Dynamic Fusion
 
 ### Table of Contents
 1. [Introduction](#introduction)
@@ -6,7 +6,7 @@
 3. [Report Generation](#report-generation)
 
 ## Introduction
- Dynamic FNC (dFNC) Fusion combines dynamic FNC from GIFT, using KMEANS kernel to get multiple states
+ Dynamic Fusion with dFNC combines dynamic FNC from GIFT, using KMEANS kernel to get multiple states
  with another modality (e.g., structural T1, gray matter) by fusion. 
  Since you get multiple states from GIFT's dynamic FNC, you have to run a dFNC Fusion batch script for each state from GIFT's dFNC.
  More information about how to run is in next section.
