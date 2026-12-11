@@ -140,3 +140,15 @@
       Basis Sets via Dynamic Fusion of Multimodal MRI Data. 
 
 ## Report Generation
+
+1. There are as many dynamicFusion_postprocessing_component_matches_*.mat as features and they will be saved by feature name. I.e., if you have components from gray-matter volumes and dFNCs the files will be named dynamicFusion_postprocessing_component_matches_struct.mat and dynamicFusion_postprocessing_component_matches_dFNC.mat.
+2. Decide which feature that will drive the matching across the states (in our case between dFNC or structural). In our case we believe the structural is the most important feature that should drive the match across states.
+3. Since state matching will occur across states using the structural image as reference we in matlab command type load('dynamicFusion_postprocessing_component_matches_struct.mat');
+4. After the load statement, open the comp_matches matrix that is 3D (state-pairs x IC-components x 2) the 3rd dimension with two dimensions represents the pairs between states.
+5. To represent the state pairs, create two matrices in matlab command window such that IC_match_state_a = squeeze(comp_matches(:,:,1)); and IC_match_state_b = squeeze(comp_matches(:,:,2));
+6. To see how the elements pair we can use matlabs nchoosek command. E.g., if N_states = 3 then state_combinations = nchoosek(1:3, 2)=
+     1     2
+     1     3
+     2     3
+7. Now we know which components and states matches. The results from the first row from nchoosek(1:3, 2) represents the states in the first row such that IC_match_state_a(state_combinations(1,1), :, 1) matches IC_match_state_b(state_combinations(1,2), :, 2).
+8. 
