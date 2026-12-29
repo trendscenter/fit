@@ -260,7 +260,12 @@ for nFig = 1:numFigures
         
     end
     % end loop over number of axes
-    
+    try
+        % Needed for proper ordering
+        drawnow;
+        snapnow;
+    catch
+    end
 end
 % end loop over number of figures
 
