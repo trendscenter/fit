@@ -43,10 +43,24 @@ end
 histData = ica_fuse_calculate_histogram(histParameters, histogram_criteria, threshold, combNumber, selFeatures, selComp);
 
 graphicsH = repmat(struct('H', []), 1, length(histData(1).group));
+
+
 %%%%%%%% Display histograms %%%%%%%
 % Plot Histogram of groups
 for nn = 1:length(histData(1).group)
     hData = histData(1).group(nn).data;
+    b_run_sub_specific = 1;
+    ica_stack = dbstack;
+    isGUI = any(strcmp({ica_stack.name}, 'doneCallback'));
+    if isGUI && (size(hData,3) > 50)
+        skip_subject_spec = questdlg(['Subject specific plot of ' deblank(groupNames(selGroups(nn), :)) ' have so many subjects it may take too much time to process. Do you want to SKIP this time consuming plot (Yes/No)?'], 'Skip Plot', 'Yes', 'No', 'Yes');
+        if (~isempty(skip_subject_spec))
+            if strcmpi('yes',lower(skip_subject_spec))
+                b_run_sub_specific = 0; % false
+            end
+        end
+    end
+
     hData = log(hData + 1);
     size_data = size(hData);
     if nn == 1
@@ -54,9 +68,11 @@ for nn = 1:length(histData(1).group)
         voxelValues = histData(1).hIndex;
     end
     meanHist(:, :, nn) = mean(hData, length(size_data));
-    [graphicsH(nn).H, axesHandle] = plotIm(hData, ['Group ', deblank(groupNames(selGroups(nn), :))], hot);
-    axesH = findobj(graphicsH(nn).H, 'tag', 'axes1');
-    drawText(axesH, selFeatures, featureNames);
+    if b_run_sub_specific
+        [graphicsH(nn).H, axesHandle] = plotIm(hData, ['Group ', deblank(groupNames(selGroups(nn), :))], hot);
+        axesH = findobj(graphicsH(nn).H, 'tag', 'axes1');
+        drawText(axesH, selFeatures, featureNames);
+    end
 end
 
 % Plot difference histograms
@@ -65,6 +81,10 @@ m1 = squeeze(meanHist(:, :, 1));
 
 % Mean for group 1
 graphCount = length(graphicsH);
+if ~b_run_sub_specific
+    % Subspecific was never run
+    graphCount = graphCount - 1;
+end
 axesTitle = ['Mean of Group ', deblank(groupNames(selGroups(1), :))];
 [graphicsH(graphCount + 1).H, axesHandle] = plotIm(m1, axesTitle, hot, axesTitle);
 drawText(axesHandle, selFeatures, featureNames);
